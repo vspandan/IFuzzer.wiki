@@ -1,5 +1,7 @@
 * [Home](https://github.com/vspandan/IFuzzer/wiki)
 * [Introduction](https://github.com/vspandan/IFuzzer/wiki/Introduction)
+     * [Getting Source](https://github.com/vspandan/IFuzzer/wiki/Introduction#getting-ifuzzer-source)
+     * [Dependencies](https://github.com/vspandan/IFuzzer/wiki/Introduction#dependencies)
 * [Contribution](https://github.com/vspandan/IFuzzer/wiki/Contribution)
 * [Documentation](https://github.com/vspandan/IFuzzer/wiki/Documentation)
     * [Using IFuzzer](https://github.com/vspandan/IFuzzer/wiki/Documentation#using-ifuzzer)
