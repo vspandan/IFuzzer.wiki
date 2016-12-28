@@ -12,3 +12,8 @@ Configure following in run.sh (bash script)
 "-s" Target  
 "-c < grammar spec file >" Generate Parser  
 
+### Code Generation Configurations  
+* All code generation related configurations must be updated or added in "ConfigFile.properties"
+* Configuration file is mapped in "GECodeGenerator.py"
+
+-- will be updated soon
