@@ -20,7 +20,8 @@ https://github.com/vspandan/IFuzzer/archive/master.zip
 * Python
 * pip/setuptools for Python and Jython
 * autoconf2.13
-* [js_31beautify](https://pypi.python.org/pypi/jsbeautifier) module for Python and Jython
+* [jsbeautify](https://pypi.python.org/pypi/jsbeautifier) module for Python and Jython
+* [lizard](https://pypi.python.org/pypi/lizard/) module for Python and Jython
 * ANTLR (antlr-4.5-rc-2-complete.jar)
 * Valgrind  
 If required:  
